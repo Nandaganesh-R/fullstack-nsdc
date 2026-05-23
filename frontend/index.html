@@ -1,112 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <title>Auth Page</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
-
 <body>
 
-    <div class="container">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
 
+    <div class="container">
         <div class="form-box">
 
-            <h2 id="formTitle">
-                Login
-            </h2>
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 2L15.5 6V12L9 16L2.5 12V6L9 2Z" fill="#080808" stroke="#080808" stroke-width="1.2" stroke-linejoin="round"/>
+                        <circle cx="9" cy="9" r="2.5" fill="#e8ff47"/>
+                    </svg>
+                </div>
+                <span class="logo-name"></span>
+            </div>
+
+            <h2 id="formTitle" style="text-align: center;">Welcome back.</h2>
+            <p class="form-subtitle" id="formSubtitle">Sign in to your account to continue</p>
 
             <!-- REGISTER FIELDS -->
-
             <div id="registerFields" class="hidden">
+                <div class="section-divider"><span>Profile</span></div>
 
                 <div class="input-group">
-
-                    <input
-                        type="text"
-                        id="name"
-                        placeholder="Enter Name"
-                    >
-
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Alex Johnson">
                     <small id="nameError"></small>
-
                 </div>
 
                 <div class="input-group">
-
-                    <input
-                        type="text"
-                        id="phone"
-                        placeholder="Enter Phone Number"
-                    >
-
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" placeholder="10-digit number">
                     <small id="phoneError"></small>
-
                 </div>
 
+                <div class="section-divider"><span>Credentials</span></div>
             </div>
 
-            <!-- EMAIL -->
-
             <div class="input-group">
-
-                <input
-                    type="email"
-                    id="email"
-                    placeholder="Enter Email"
-                >
-
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@example.com">
                 <small id="emailError"></small>
-
             </div>
-
-            <!-- PASSWORD -->
 
             <div class="input-group">
-
-                <input
-                    type="password"
-                    id="password"
-                    placeholder="Enter Password"
-                >
-
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="••••••••">
                 <small id="passwordError"></small>
-
             </div>
 
-            <button
-                onclick="handleSubmit()"
-                id="submitBtn"
-            >
-                Login
-            </button>
+            <button onclick="handleSubmit()" id="submitBtn">Sign In →</button>
 
             <p id="toggleText">
-
                 Don't have an account?
-
-                <span onclick="toggleForm()">
-                    Register here
-                </span>
-
+                <span onclick="toggleForm()">Register here</span>
             </p>
 
         </div>
-
     </div>
 
+    <div class="footer-brand">Secured &amp; encrypted</div>
+
     <script src="script.js"></script>
-
 </body>
-
 </html>
